@@ -25,6 +25,9 @@ I'm a passionate Computer Science student from India who enjoys solving problems
 * JavaScript
 * HTML5
 * CSS3
+* React.js
+* Dsa
+* Sql
 
 ### Tools & Technologies
 
